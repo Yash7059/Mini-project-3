@@ -1,4 +1,31 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Next.js Mini Project 3 🚀
+
+A full-stack Next.js project focused on modern features like Form Actions, Server Actions, and Form Revalidation with MongoDB database integration. This project helped me understand server-side data handling and real-time UI updates in Next.js.
+
+## ✨ Features
+- Form Actions in Next.js
+- Server Actions
+- Form Revalidation
+- MongoDB Database Integration
+- Create & Read Data Operations
+- Clean and Responsive UI
+
+## 📚 What I Learned
+- Handling forms with Server Actions
+- Connecting MongoDB with Next.js
+- Revalidating data after form submission
+- Backend data flow in Next.js
+- Modern full-stack development concepts
+
+## 🛠️ Tech Stack
+- Next.js
+- React.js
+- MongoDB
+- JavaScript
+- Tailwind CSS
+
+## 🎯 Purpose
+This project is part of my learning journey in Next.js and full-stack web development to understand modern backend operations and database management.
 
 ## Getting Started
 
